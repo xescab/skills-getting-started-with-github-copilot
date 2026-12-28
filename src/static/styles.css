@@ -89,17 +89,57 @@ section h3 {
 }
 
 .participant-list {
-  padding-left: 20px;
+  padding: 0;
+  list-style: none;
   color: #444;
 }
 
-.participant-list li {
-  padding: 2px 0;
+.participant-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 4px 0;
+}
+
+.participant-email {
   overflow-wrap: anywhere;
 }
 
-.participant-list li::marker {
-  color: #3949ab;
+.participant-remove {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  border-radius: 4px;
+  background-color: transparent;
+  color: #c62828;
+}
+
+.participant-remove:hover {
+  background-color: #ffebee;
+  color: #b71c1c;
+}
+
+.participant-remove:focus-visible {
+  outline: 2px solid #c62828;
+  outline-offset: 2px;
+}
+
+.participant-remove:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.participant-remove svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .participant-empty {
